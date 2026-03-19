@@ -27,9 +27,23 @@ A Python-based interactive command-line application that predicts the visibility
    ```
 
 2. Create and activate a Virtual Environment (Recommended):
+
+   **For Linux/macOS:**
    ```bash
    python3 -m venv .venv
    source .venv/bin/activate
+   ```
+
+   **For Windows (Command Prompt):**
+   ```cmd
+   python -m venv .venv
+   .venv\Scripts\activate.bat
+   ```
+
+   **For Windows (PowerShell):**
+   ```powershell
+   python -m venv .venv
+   .venv\Scripts\Activate.ps1
    ```
 
 3. Install the required dependencies:
@@ -51,8 +65,14 @@ To use this application, you need accurate astronomical data. It is highly recom
 ### Running the Application
 Make sure your virtual environment is activated, then run the main Python script from your terminal:
 
+**For Linux/macOS:**
 ```bash
 python3 stellarium-hilal-checker.py
+```
+
+**For Windows:**
+```cmd
+python stellarium-hilal-checker.py
 ```
 
 Follow the on-screen interactive prompts. You will be asked to enter:
