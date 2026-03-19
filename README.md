@@ -26,7 +26,13 @@ A Python-based interactive command-line application that predicts the visibility
    cd stellarium-hilal-checker
    ```
 
-2. Install the required dependencies:
+2. Create and activate a Virtual Environment (Recommended):
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+
+3. Install the required dependencies:
    ```bash
    pip install -r requirements.txt
    ```
@@ -43,10 +49,10 @@ To use this application, you need accurate astronomical data. It is highly recom
 5. The Time of Conjunction (Ijtimak) can be approximated by reversing the time until the Moon and Sun are at their closest angular distance, or by using Stellarium's Ephemeris tool.
 
 ### Running the Application
-Run the main Python script from your terminal:
+Make sure your virtual environment is activated, then run the main Python script from your terminal:
 
 ```bash
-python stellarium-hilal-checker.py
+python3 stellarium-hilal-checker.py
 ```
 
 Follow the on-screen interactive prompts. You will be asked to enter:
