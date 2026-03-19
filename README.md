@@ -33,6 +33,16 @@ A Python-based interactive command-line application that predicts the visibility
 
 ## Usage
 
+### Where to Get the Data
+To use this application, you need accurate astronomical data. It is highly recommended to use **Stellarium**, a free open-source planetarium software.
+
+1. Open Stellarium and configure your exact location.
+2. Set the date and time to sunset (maghrib) on the day of observation (typically the 29th of the lunar month).
+3. Click on the **Sun**, and record its Azimuth and Altitude (in Degrees, Minutes, and Seconds).
+4. Click on the **Moon**, and record its Azimuth and Altitude (in Degrees, Minutes, and Seconds).
+5. The Time of Conjunction (Ijtimak) can be approximated by reversing the time until the Moon and Sun are at their closest angular distance, or by using Stellarium's Ephemeris tool.
+
+### Running the Application
 Run the main Python script from your terminal:
 
 ```bash
